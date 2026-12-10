@@ -1,4 +1,4 @@
-# awen
+# Awen
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,137 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-awen is a company surfaced via the API Evangelist harvest backlog (source: vc-portfolio; backed by y-combinator) and added to the network as a stub for full-pipeline profiling.
-- https://www.awen.ai/
+Awen is an AI-powered visual creation platform that transforms conversational prompts into images, videos, and narratives. Designed for creatives and teams, it enables rapid generation of design assets, advertising visuals, and storytelling media. Backed by Y Combinator and founded in 2024, Awen offers a free tier and paid plans with expanded model access, supporting collaborative workflows and scalable creative production.
+
+**Areas:** AI · VisualCreation · CreativeTools · SaaS · YCombinator
+
+## Awen on APIs.io
+
+Everything profiled for Awen is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/awen/](https://apis.io/providers/awen/)** — or go straight to one of the APIs or properties below.
+
+### APIs (5)
+
+- [Awen Billing API](https://apis.io/apis/awen/awen-billing-api/) — Plans, billing status, plan-change quotes, checkout handoffs, billing portal, and opt-in autonomous billing mutations. Needs an Owner OAuth connection with…
+- [Awen Create API](https://apis.io/apis/awen/awen-create-api/) — awen's agent and direct actions, which spend from the organisation's balance. Needs `awen:create`.
+- [Awen Key API](https://apis.io/apis/awen/awen-key-api/) — The API key the call is sent with. Works with any key; not an MCP tool.
+- [Awen Organise API](https://apis.io/apis/awen/awen-organise-api/) — Projects, conversations and the Drive. Needs `awen:write`.
+- [Awen Read API](https://apis.io/apis/awen/awen-read-api/) — Projects, conversations, files, lineage and turns. Needs `awen:read`.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Awen Agentic Access](https://apis.io/agentic-access/awen/awen-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Awen Context](https://apis.io/jsonld/awen/awen-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Awen API Rules](https://apis.io/rules/awen/awen-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Awen Authentication](https://apis.io/security/awen/awen-authentication/)
+- [Awen Domain Security](https://apis.io/security/awen/awen-domain-security/)
+- [Awen Vulnerability Disclosure](https://apis.io/security/awen/awen-vulnerability-disclosure/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Awen Scopes](https://apis.io/scopes/awen/awen-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Awen Plans Pricing](https://apis.io/plans/awen/awen-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.awen.ai/)
+- [Documentation](https://docs.awen.ai/)
+- [Getting started](https://docs.awen.ai/api/quickstart)
+- [API reference](https://docs.awen.ai/api/reference)
+- [Pricing](https://www.awen.ai/pricing)
+- [Changelog](https://www.awen.ai/changelog)
+- [Blog](https://www.awen.ai/blog)
+- [Security](https://www.awen.ai/security)
+- [Terms of service](https://www.awen.ai/terms)
+- [Privacy policy](https://www.awen.ai/privacy)
+
+## API Evangelist rating
+
+**Kin Score 57.6** — strong · rubric 0.34.0 · scored 2026-12-10
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.9 |
+| Contract quality | 55.7 |
+| Contract governance | 79.1 |
+| Operational transparency | 23.8 |
+| Developer ergonomics | 48.1 |
+| Access clarity | 48.5 |
+
+**Agent readiness 50.9** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | documented (partial credit) |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+
+**Regulatory alignment 37.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/awen/](https://apis.io/providers/awen/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Awen: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/awen/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
